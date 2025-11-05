@@ -1,0 +1,145 @@
+/* Minimal styles for Header component */
+.ac-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e6e6e6;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.ac-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ac-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ac-logo-link {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+
+.ac-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.ac-nav a {
+  text-decoration: none;
+  color: #374151;
+  padding: 0.5rem 0.6rem;
+  border-radius: 6px;
+}
+
+.ac-nav a:hover {
+  background: #f3f4f6;
+}
+
+.ac-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ac-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ac-user {
+  color: #111827;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.ac-btn {
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.ac-btn-ghost {
+  background: transparent;
+  color: #111827;
+  border: 1px solid transparent;
+}
+
+.ac-cta {
+  background: #06b6d4; /* teal-400 */
+  color: white;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* Mobile toggle */
+.ac-mobile-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  padding: 0.4rem;
+  margin-left: 0.5rem;
+}
+
+.ac-hamburger {
+  width: 22px;
+  height: 2px;
+  display: block;
+  background: #111827;
+  position: relative;
+}
+.ac-hamburger::before,
+.ac-hamburger::after {
+  content: "";
+  width: 22px;
+  height: 2px;
+  background: #111827;
+  position: absolute;
+  left: 0;
+}
+.ac-hamburger::before { top: -6px; }
+.ac-hamburger::after { top: 6px; }
+
+/* Mobile menu */
+.ac-mobile-menu {
+  display: none;
+}
+
+/* Responsive rules */
+@media (max-width: 768px) {
+  .ac-nav { display: none; }
+  .ac-mobile-toggle { display: inline-flex; }
+  .ac-container { padding: 0.5rem; }
+
+  .ac-mobile-menu {
+    display: none;
+    background: white;
+    border-top: 1px solid #e6e6e6;
+  }
+  .ac-mobile-menu.open {
+    display: block;
+  }
+  .ac-mobile-menu ul { list-style: none; margin: 0; padding: 0.5rem; }
+  .ac-mobile-menu li { padding: 0.35rem 0; }
+  .ac-mobile-menu a { color: #111827; text-decoration: none; }
+
+  .ac-mobile-divider { height: 1px; background: #f3f4f6; margin: 0.5rem 0; }
+
+  .ac-btn-block { width: 100%; display: block; }
+  .ac-block { display: block; padding: 0.6rem; background: #06b6d4; color: white; border-radius: 6px; text-align: center; text-decoration: none; }
+}
